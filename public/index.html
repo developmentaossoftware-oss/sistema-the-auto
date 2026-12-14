@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b4f45">
+<title>Organiza · Teresina</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<div class="wrap" id="main"><div class="auth"><h1>Organiza</h1><p class="mut">Carregando...</p></div></div>
+<div class="sheet" id="sheet" hidden><div class="panel" id="panel" role="dialog" aria-modal="true"></div></div>
+<div class="toast" id="toast" hidden role="status"><span id="tmsg"></span></div>
+<input type="file" id="fArq" accept="image/*,application/pdf" hidden>
+<input type="file" id="fExt" accept=".ofx,.OFX" hidden>
+<input type="file" id="fBkp" accept=".json,application/json" hidden>
+<script src="/app.js"></script>
+</body>
+</html>

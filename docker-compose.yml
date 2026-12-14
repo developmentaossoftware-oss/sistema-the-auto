@@ -1,0 +1,12 @@
+services:
+  organiza:
+    build: .
+    container_name: organiza-teresina
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      # Coloque 1 quando o sistema estiver atrás de HTTPS (recomendado)
+      COOKIE_SECURE: "0"
+    volumes:
+      - ./data:/data

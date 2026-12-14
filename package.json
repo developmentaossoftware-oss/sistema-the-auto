@@ -1,0 +1,9 @@
+{
+  "name": "organiza-teresina",
+  "version": "1.0.0",
+  "description": "Organiza · Teresina — agenda, documentos e financeiro (extratos OFX) do Teresina Esporte Clube",
+  "main": "server.js",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node --no-warnings server.js" }
+}
